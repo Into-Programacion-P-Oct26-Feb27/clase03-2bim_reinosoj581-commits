@@ -38,3 +38,4 @@ public class Ejemplo01 {
     }
     
 }
+//el ".length"  sirve para saber cuántas filas tiene el arreglo principal
